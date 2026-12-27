@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="dashboard.png">resources/icons/dashboard.png</file>
+        <file alias="inventory.png">resources/icons/inventory.png</file>
+        <file alias="category.png">resources/icons/category.png</file>
+        <file alias="sales.png">resources/icons/sales.png</file>
+        <file alias="purchases.png">resources/icons/purchases.png</file>
+        <file alias="suppliers.png">resources/icons/suppliers.png</file>
+        <file alias="customers.png">resources/icons/customers.png</file>
+        <file alias="employees.png">resources/icons/employees.png</file>
+        <file alias="attendance.png">resources/icons/attendance.png</file>
+        <file alias="payroll.png">resources/icons/payroll.png</file>
+        <file alias="expenses.png">resources/icons/expenses.png</file>
+        <file alias="reports.png">resources/icons/reports.png</file>
+        <file alias="settings.png">resources/icons/settings.png</file>
+        <file alias="logout.png">resources/icons/logout.png</file>
+    </qresource>
+</RCC>
