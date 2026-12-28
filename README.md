@@ -1,13 +1,12 @@
-# Grocery-Management-system
-Grocery Management System (GMS)
+# 🛒 Grocery Management System (GMS)
 
-A Modern Desktop-Based Grocery Management Application
+### A Modern Desktop-Based Grocery Management Application
 
 A professional Grocery Management System developed using **C++, Qt Framework and SQLite3**. The application aims to simplify grocery store operations through digital inventory management, product tracking, sales processing and business administration.
 
+---
 
-
-Project Overview:
+## 📌 Project Overview
 
 The Grocery Management System (GMS) is a desktop application designed to help grocery businesses manage their daily operations efficiently.
 
@@ -15,21 +14,21 @@ The system focuses on reducing manual record keeping, improving inventory contro
 
 This project demonstrates practical software development, database management, object-oriented programming and desktop application development.
 
-✨ Key Features
+## ✨ Key Features
 
-- User Authentication – Secure login interface for system access.
-- Dashboard – Centralized overview of grocery store operations.
-- Product Management – Organize and manage grocery products.
-- Inventory Management – Monitor stock quantities and product availability.
-- Sales Management** – Support grocery sales operations.
-- Employee Management – Organize employee information.
-- Payroll Management – Support employee salary records.
-- Reports and Analytics – Present business information for decision-making.
-- Theme Switching – Light and dark appearance options.
+- 🔐 **User Authentication** – Secure login interface for system access.
+- 📊 **Dashboard** – Centralized overview of grocery store operations.
+- 📦 **Product Management** – Organize and manage grocery products.
+- 📋 **Inventory Management** – Monitor stock quantities and product availability.
+- 💰 **Sales Management** – Support grocery sales operations.
+- 👥 **Employee Management** – Organize employee information.
+- 💵 **Payroll Management** – Support employee salary records.
+- 📈 **Reports and Analytics** – Present business information for decision-making.
+- 🎨 **Theme Switching** – Light and dark appearance options.
 
 *Note: Features should be marked as completed only when implemented and tested in the current version.*
 
-Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -40,10 +39,27 @@ Technologies Used
 | Git | Version control |
 | GitHub | Source code hosting |
 
+## 🖥️ Application Screenshots
 
-Project Structure
+Screenshots will be added to demonstrate the application's interface and functionality.
 
-'''
+### 1. Login Interface
+![Login Interface](screenshots/login.png)
+
+### 2. Main Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Inventory Management
+![Inventory Management](screenshots/inventory.png)
+
+### 4. Sales Management
+![Sales Management](screenshots/sales.png)
+
+*Add your actual application screenshots to a folder named `screenshots` in the repository.*
+
+## 📂 Project Structure
+
+```text
 Grocery-Management-system/
 │
 ├── resources/
@@ -79,33 +95,33 @@ Before running the application, ensure you have:
 - CMake.
 - SQLite support for Qt.
 
-Steps to Run
+### Steps to Run
 
-1. Clone the repository**
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Nyiren/Grocery-Management-system.git
 ```
 
-2. Navigate into the project directory**
+**2. Navigate into the project directory**
 
 ```bash
 cd Grocery-Management-system
 ```
 
-3. Open the project**
+**3. Open the project**
 
 Open Qt Creator and select the `CMakeLists.txt` file.
 
-4. Configure the project**
+**4. Configure the project**
 
 Select a compatible Qt kit and configure the CMake project.
 
-5. Build and run**
+**5. Build and run**
 
 Build the project and run the application from Qt Creator.
 
- 🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Digitize grocery store management operations.
 - Improve inventory monitoring and product organization.
@@ -114,7 +130,7 @@ Build the project and run the application from Qt Creator.
 - Demonstrate practical C++ and Qt application development.
 - Develop a maintainable desktop software solution.
 
- 🚀 Future Improvements
+## 🚀 Future Improvements
 
 - Barcode and SKU scanning.
 - Supplier management.
@@ -124,9 +140,9 @@ Build the project and run the application from Qt Creator.
 - Improved security and user permissions.
 - Automated inventory notifications.
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-Lee Nyirenda
+**Lee Nyirenda**
 
 Computer Studies Graduate | C++ Developer | Qt & SQL Enthusiast
 
@@ -134,18 +150,18 @@ Computer Studies Graduate | C++ Developer | Qt & SQL Enthusiast
 - 📧 Email: leenyireda@gmail.com
 - 💻 GitHub: [Nyiren](https://github.com/Nyiren)
 
-Project Background
+## 🎓 Project Background
 
 This project represents my practical application of knowledge gained through my TEVETA Advanced Certificate in Computer Studies at Lusaka Business and Technical College (LBTC).
 
 It demonstrates my interest in software engineering, database development, desktop applications and building technology solutions for real-world business challenges.
 
-License
+## 📜 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-
+---
 
 ⭐ If you find this project interesting, consider giving the repository a star.
 
-Building technology solutions to solve real-world problems.**
+**Building technology solutions to solve real-world problems.**
